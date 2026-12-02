@@ -240,7 +240,7 @@ body{
    <h2>FACEBOOK TOKEN CHECKER</h2>
    <p>Facebook token/Facebook token checker offline loader.</p>
    <a class="btn facebook-btn"
-   href="https://token-checker-2-3uox.onrender.com/"
+   href="https://token-checker77.onrender.com/"
    target="_blank">FACEBOOK TOKEN CHECKER</a>
   </div>
 
