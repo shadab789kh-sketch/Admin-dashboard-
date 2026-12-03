@@ -8,284 +8,333 @@ html_content = '''
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>NAWAB KIING - Hacker Panel</title>
-<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<title>NAWAB KIING - VIP Hacker Panel</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700;900&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
 
 <style>
-*{
- margin:0;
- padding:0;
- box-sizing:border-box;
- font-family:'Poppins',sans-serif;
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
-body{
- min-height:100vh;
- color:white;
- background:
- linear-gradient(rgba(0,0,0,.78),rgba(10,0,8,.88)),
- url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1470&q=80')
- center/cover fixed;
- overflow-x:hidden;
+body {
+    min-height: 100vh;
+    font-family: 'Poppins', sans-serif;
+    color: #fff;
+    background:
+        linear-gradient(135deg, rgba(2,5,20,.94), rgba(10,10,35,.90)),
+        url("https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=1470&q=80");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
 }
 
-.login-box{
- min-height:100vh;
- display:flex;
- flex-direction:column;
- align-items:center;
- justify-content:center;
- padding:20px;
- background:rgba(0,0,0,.35);
+.login-box {
+    width: 90%;
+    max-width: 380px;
+    margin: 100px auto;
+    padding: 30px;
+    text-align: center;
+    border: 1px solid #00d9ff;
+    border-radius: 18px;
+    background: rgba(3, 8, 25, .94);
+    box-shadow: 0 0 25px #00d9ff66;
 }
 
-.login-box h2{
- font-family:'Orbitron',sans-serif;
- font-size:clamp(22px,5vw,42px);
- color:#ff1744;
- text-align:center;
- margin-bottom:25px;
- text-shadow:0 0 15px red,0 0 30px #ff003c;
+.login-box h1 {
+    font-family: 'Orbitron', sans-serif;
+    color: #00d9ff;
+    margin-bottom: 22px;
+    font-size: 25px;
 }
 
-.login-box input{
- width:min(500px,90vw);
- padding:15px;
- margin:10px 0;
- background:#080008;
- color:white;
- border:2px solid #ff1744;
- border-radius:12px;
- text-align:center;
- font-size:16px;
- outline:none;
- box-shadow:0 0 12px #ff174455;
+.login-box input {
+    width: 100%;
+    padding: 13px;
+    margin: 9px 0;
+    border: 1px solid #00d9ff;
+    border-radius: 8px;
+    background: #080e24;
+    color: white;
+    outline: none;
 }
 
-.login-btn{
- padding:14px 55px;
- margin-top:20px;
- background:linear-gradient(90deg,#900020,#ff1744);
- color:white;
- border:1px solid #ff617d;
- border-radius:50px;
- font-family:'Orbitron',sans-serif;
- font-weight:900;
- cursor:pointer;
- box-shadow:0 0 20px #ff1744;
+.login-box button {
+    width: 100%;
+    padding: 13px;
+    margin-top: 12px;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    background: linear-gradient(90deg,#004cff,#00d9ff);
 }
 
-.container{
- display:none;
- min-height:100vh;
- padding:25px 15px;
- background:rgba(0,0,0,.45);
+.container {
+    display: none;
+    width: 94%;
+    max-width: 1100px;
+    margin: 35px auto;
+    padding-bottom: 30px;
 }
 
-.panel-title{
- text-align:center;
- font-family:'Orbitron',sans-serif;
- color:#ff1744;
- font-size:clamp(20px,4vw,38px);
- margin-bottom:25px;
- text-shadow:0 0 15px red;
+.panel-title {
+    text-align: center;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 28px;
+    color: #00d9ff;
+    text-shadow: 0 0 15px #00d9ff;
+    margin-bottom: 30px;
 }
 
-.cards{
- display:grid;
- grid-template-columns:repeat(2,minmax(0,1fr));
- gap:18px;
- max-width:1200px;
- margin:auto;
+.section-title {
+    font-family: 'Orbitron', sans-serif;
+    color: #ff3159;
+    text-align: center;
+    margin: 28px 0 18px;
+    font-size: 20px;
+    text-shadow: 0 0 10px #ff1744;
 }
 
-.box{
- background:linear-gradient(135deg,#100008ee,#080008ee);
- padding:25px 15px;
- border:1px solid #ff1744;
- border-radius:16px;
- text-align:center;
- box-shadow:0 0 12px #ff174455,inset 0 0 15px #ff174422;
- transition:.3s;
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 20px;
 }
 
-.box:hover{
- transform:translateY(-4px);
- box-shadow:0 0 25px #ff1744;
+.box {
+    padding: 23px;
+    border: 1px solid #00d9ff;
+    border-radius: 15px;
+    text-align: center;
+    background: rgba(4, 12, 35, .93);
+    box-shadow: 0 0 15px #00d9ff33;
+    transition: .3s;
 }
 
-.box h2{
- font-family:'Orbitron',sans-serif;
- font-size:clamp(15px,2.2vw,23px);
- color:#fff;
- margin-bottom:10px;
- text-shadow:0 0 8px red;
+.box:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0 25px #00d9ff88;
 }
 
-.box p{
- font-size:13px;
- color:#ccc;
- margin-bottom:18px;
- line-height:1.6;
+.box h2 {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 17px;
+    color: #00d9ff;
+    margin-bottom: 12px;
 }
 
-.btn{
- display:inline-block;
- padding:12px 22px;
- border-radius:50px;
- text-decoration:none;
- color:white;
- font-size:13px;
- font-weight:700;
- border:1px solid #ffffff55;
- transition:.3s;
+.box p {
+    font-size: 13px;
+    color: #cbd5e1;
+    margin-bottom: 17px;
 }
 
-.btn:hover{
- transform:scale(1.05);
- filter:brightness(1.2);
+.btn {
+    display: inline-block;
+    width: 100%;
+    padding: 11px 14px;
+    border-radius: 8px;
+    text-decoration: none;
+    color: white;
+    font-weight: 700;
+    font-size: 13px;
+    background: linear-gradient(90deg,#004cff,#00bfff);
+    transition: .3s;
 }
 
-.token-btn{
- background:linear-gradient(90deg,#8500bb,#ff008c);
- box-shadow:0 0 12px #ff00aa66;
+.btn:hover {
+    filter: brightness(1.2);
+    transform: scale(1.02);
 }
 
-.group-btn{
- background:linear-gradient(90deg,#3600aa,#a100ff);
- box-shadow:0 0 12px #a100ff66;
+/* SERVER 01 - BLUE / CYAN */
+.server-01 {
+    background: linear-gradient(135deg,#031a38,#06102b);
+    border: 1px solid #00d9ff;
+    box-shadow: 0 0 18px #00d9ff55, inset 0 0 20px #0077ff22;
+}
+.server-01 h2 {
+    color: #00d9ff;
+    text-shadow: 0 0 12px #00d9ff;
+}
+.server-01 .btn {
+    background: linear-gradient(90deg,#004cff,#00d9ff);
 }
 
-.facebook-btn{
- background:linear-gradient(90deg,#0045bb,#0088ff);
- box-shadow:0 0 12px #0088ff66;
+/* SERVER 02 - RED */
+.server-02 {
+    background: linear-gradient(135deg,#350512,#16040d);
+    border: 1px solid #ff1744;
+    box-shadow: 0 0 18px #ff174455, inset 0 0 20px #ff174422;
+}
+.server-02 h2 {
+    color: #ff3159;
+    text-shadow: 0 0 12px #ff1744;
+}
+.server-02 .btn {
+    background: linear-gradient(90deg,#a00025,#ff1744);
 }
 
-.telegram-btn{
- background:linear-gradient(90deg,#006b9e,#00c8ff);
- box-shadow:0 0 12px #00c8ff66;
+/* SERVER 03 - PURPLE */
+.server-03 {
+    background: linear-gradient(135deg,#260744,#100523);
+    border: 1px solid #bd68ff;
+    box-shadow: 0 0 18px #a000ff55, inset 0 0 20px #a000ff22;
+}
+.server-03 h2 {
+    color: #cb8cff;
+    text-shadow: 0 0 12px #a000ff;
+}
+.server-03 .btn {
+    background: linear-gradient(90deg,#6900bd,#bd42ff);
 }
 
-.instagram-btn{
- background:linear-gradient(45deg,#ff8a00,#e60073,#8a00ff);
- box-shadow:0 0 12px #ff008866;
+/* SERVER 04 - GREEN */
+.server-04 {
+    background: linear-gradient(135deg,#032d20,#031810);
+    border: 1px solid #00ffaa;
+    box-shadow: 0 0 18px #00ffaa55, inset 0 0 20px #00ffaa22;
+}
+.server-04 h2 {
+    color: #00ffaa;
+    text-shadow: 0 0 12px #00ffaa;
+}
+.server-04 .btn {
+    background: linear-gradient(90deg,#007c50,#00cc88);
 }
 
-.footer{
- text-align:center;
- color:#ff1744;
- font-family:'Orbitron',sans-serif;
- letter-spacing:3px;
- margin:30px 0 10px;
- text-shadow:0 0 12px red;
+/* OTHER BUTTON STYLES */
+.group .btn {
+    background: linear-gradient(90deg,#6a00ff,#bd42ff);
+}
+.facebook .btn {
+    background: linear-gradient(90deg,#005bea,#00c6fb);
+}
+.telegram .btn {
+    background: linear-gradient(90deg,#0088cc,#00c6ff);
+}
+.instagram .btn {
+    background: linear-gradient(90deg,#833ab4,#fd1d1d,#fcb045);
 }
 
-@media(max-width:700px){
- .cards{
-  grid-template-columns:1fr;
- }
+footer {
+    text-align: center;
+    padding: 25px 10px;
+    color: #9ca3af;
+    font-size: 12px;
+}
+
+@media(max-width:600px) {
+    .panel-title {
+        font-size: 21px;
+    }
+    .container {
+        width: 92%;
+    }
 }
 </style>
 </head>
 
 <body>
 
+<!-- LOGIN -->
 <div class="login-box" id="loginBox">
- <h2>NAWAB KIING PANEL</h2>
-
- <input type="text" id="username"
- placeholder="Type Username...">
-
- <input type="password" id="password"
- placeholder="Type Password...">
-
- <button class="login-btn" onclick="login()">
- ⚔ LOGIN ⚔
- </button>
+    <h1>NAWAB KIING</h1>
+    <input type="text" id="username" placeholder="Enter Username">
+    <input type="password" id="password" placeholder="Enter Password">
+    <button onclick="login()">LOGIN</button>
+    <p id="error" style="color:#ff3159;margin-top:12px;"></p>
 </div>
 
-<div class="container" id="mainContent">
+<!-- MAIN PANEL -->
+<div class="container" id="mainPanel">
 
- <h1 class="panel-title">
- ☠ NAWAB KIING • HACKER ZONE ☠
- </h1>
+    <h1 class="panel-title">★ NAWAB KIING VIP PANEL ★</h1>
 
- <div class="cards">
+    <!-- CONVO SERVERS -->
+    <h2 class="section-title">✦ FACEBOOK CONVO SERVERS ✦</h2>
 
-  <div class="box">
-   <h2>FB CONVO SERVER</h2>
-   <p>Offline FB inbox/group messaging via token.</p>
-   <a class="btn token-btn"
-   href="https://09y1gl4crt.apps.bot-hosting.cloud"
-   target="_blank">FB OFFLINE SERVER</a>
-  </div>
+    <div class="cards">
 
-  <div class="box">
-   <h2>FB CONVO SERVER</h2>
-   <p>Offline FB inbox/group messaging via token.</p>
-   <a class="btn token-btn"
-   href="https://jbmd0r7pho.apps.bot-hosting.cloud"
-   target="_blank">FB OFFLINE SERVER</a>
-  </div>
+        <div class="box server-01">
+            <h2>FB SERVER 01</h2>
+            <p>Blue Neon Convo Server</p>
+            <a class="btn" href="https://g5weghrgyu.apps.bot-hosting.cloud/" target="_blank" rel="noopener">OPEN FB DC SERVER 01</a>
+        </div>
 
-  <div class="box">
-   <h2>GROUP UID FINDER</h2>
-   <p>Facebook uid / Group uid finder.</p>
-   <a class="btn group-btn"
-   href="https://group-uid.vercel.app/"
-   target="_blank">GROUP UID FINDER</a>
-  </div>
+        <div class="box server-02">
+            <h2>FB SERVER 02</h2>
+            <p>Red Fire Convo Server</p>
+            <a class="btn" href="https://09y1gl4crt.apps.bot-hosting.cloud/" target="_blank" rel="noopener">OPEN FB DC SERVER 02</a>
+        </div>
 
-  <div class="box">
-   <h2>FACEBOOK TOKEN CHECKER</h2>
-   <p>Facebook token/Facebook token checker offline loader.</p>
-   <a class="btn facebook-btn"
-   href="https://token-checker77.onrender.com/"
-   target="_blank">FACEBOOK TOKEN CHECKER</a>
-  </div>
+        <div class="box server-03">
+            <h2>FB SERVER 03</h2>
+            <p>Purple Neon Convo Server</p>
+            <a class="btn" href="https://hvow6qd3z8.apps.bot-hosting.cloud/" target="_blank" rel="noopener">OPEN FB SERVER 03 </a>
+        </div>
 
-  <div class="box">
-   <h2>TELEGRAM OFFLINE SERVER</h2>
-   <p>Telegram group/inbox server.</p>
-   <a class="btn telegram-btn"
-   href="https://t.me/"
-   target="_blank">OPEN TELEGRAM</a>
-  </div>
+        <div class="box server-04">
+            <h2>FB SERVER 04</h2>
+            <p>Green Matrix Convo Server</p>
+            <a class="btn" href="https://jbmd0r7pho.apps.bot-hosting.cloud" target="_blank" rel="noopener">OPEN FB SERVER 04 </a>
+        </div>
 
-  <div class="box">
-   <h2>UPCOMING LOADER</h2>
-   <p>Coming soon on 25 July.</p>
-   <a class="btn instagram-btn"
-   href="https://www.instagram.com/"
-   target="_blank">INSTAGRAM LAUNCH</a>
-  </div>
+    </div>
 
- </div>
+    <!-- OTHER SERVICES -->
+    <h2 class="section-title">✦ OTHER SERVICES ✦</h2>
 
- <div class="footer">
- HACK • ENJOY • STAY LEGEND
- </div>
+    <div class="cards">
+
+        <div class="box group">
+            <h2>GROUP UID</h2>
+            <p>Open Group UID Tool</p>
+            <a class="btn" href="https://group-uid.vercel.app/" target="_blank" rel="noopener">OPEN GROUP UID</a>
+        </div>
+
+        <div class="box facebook">
+            <h2>FACEBOOK TOKEN</h2>
+            <p>Facebook Token Checker</p>
+            <a class="btn" href="https://token-checker77.onrender.com/" target="_blank" rel="noopener">OPEN TOKEN CHECKER</a>
+        </div>
+
+        <div class="box telegram">
+            <h2>FACEBOOK 2FA</h2>
+            <p>Visit Facebook</p>
+            <a class="btn" href="https://twof-token-app.onrender.com/" target="_blank" rel="noopener">OPEN 2FA TOKEN CONVERSION</a>
+        </div>
+
+        <div class="box instagram">
+            <h2>INSTAGRAM</h2>
+            <p>Visit Instagram</p>
+            <a class="btn" href="https://www.instagram.com/" target="_blank" rel="noopener">COMING SOON</a>
+        </div>
+
+    </div>
+
+    <footer>
+        © 2026 NAWAB KIING | VIP PANEL
+    </footer>
 
 </div>
 
 <script>
-function login(){
- const user=document.getElementById('username').value;
- const pass=document.getElementById('password').value;
+function login() {
+    const user = document.getElementById("username").value;
+    const pass = document.getElementById("password").value;
 
- if(user==="admin" && pass==="1234"){
-  document.getElementById('loginBox').style.display='none';
-  document.getElementById('mainContent').style.display='block';
- }else{
-  alert('Wrong Username or Password!');
- }
+    if (user === "admin" && pass === "1234") {
+        document.getElementById("loginBox").style.display = "none";
+        document.getElementById("mainPanel").style.display = "block";
+    } else {
+        document.getElementById("error").innerText = "Wrong Username or Password!";
+    }
 }
-
-document.addEventListener('keydown',function(e){
- if(e.key==='Enter'){
-  login();
- }
-});
 </script>
 
 </body>
